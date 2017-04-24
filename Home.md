@@ -1,4 +1,4 @@
-<div id="glowscript" class="glowscript">
+`<div id="glowscript" class="glowscript">
 <link type="text/css" href="http://www.glowscript.org/css/redmond/2.1/jquery-ui.custom.css" rel="stylesheet" />
 <link href="http://fonts.googleapis.com/css?family=Inconsolata" rel="stylesheet" type="text/css" />
 <link type="text/css" href="http://www.glowscript.org/css/ide.css" rel="stylesheet" />
@@ -213,4 +213,4 @@ function main(_) { var version, box, sphere, cylinder, pyramid, cone, helix, ell
 
 ;$(function(){ window.__context = { glowscript_container: $("#glowscript").removeAttr("id") }; main(__func) })})()
 //--><!]]></script>
-</div>
+</div>`
