@@ -17,4 +17,6 @@ This is caused by the ball traveling through air and feeling a resistance. This 
 ###  Slider
 ![Slider Horizontal](https://github.com/AdamOCJ/FinalProject/blob/master/slider-hor.png?raw=true)
 ![Slider Vertical](https://github.com/AdamOCJ/FinalProject/blob/master/slider-vert.png?raw=true)
+
 [Slider Isometric view](http://www.glowscript.org/#/user/AdamOCJ/folder/Public/program/Slider-Iso)
+[Slider Isometric view](http://www.glowscript.org/#/user/AdamOCJ/folder/Public/program/Fastball-Iso)
