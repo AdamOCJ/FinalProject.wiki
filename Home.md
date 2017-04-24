@@ -21,3 +21,9 @@ This is caused by the ball traveling through air and feeling a resistance. This 
 ![Slider Vertical](https://github.com/AdamOCJ/FinalProject/blob/master/slider-vert.png?raw=true)
 
 [Slider Isometric View Animation](http://www.glowscript.org/#/user/AdamOCJ/folder/Public/program/Slider-Iso)
+
+### Curveball
+![Curveball Horizontal](https://github.com/AdamOCJ/FinalProject/blob/master/Curve-Hor.png?raw=true)
+![Curveball Vertical](https://github.com/AdamOCJ/FinalProject/blob/master/Curve-Vert.png?raw=true)
+
+[Curveball Isometric View Animation](http://www.glowscript.org/#/user/AdamOCJ/folder/Public/program/Curveball-Iso)
