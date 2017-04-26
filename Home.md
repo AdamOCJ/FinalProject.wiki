@@ -35,3 +35,7 @@ The goal for this project is to model and simulate several different types of pi
 ![Curveball Vertical](https://github.com/AdamOCJ/FinalProject/blob/master/Curve-Vert.png?raw=true)
 
 [Curveball Isometric View Animation](http://www.glowscript.org/#/user/AdamOCJ/folder/Public/program/Curveball-Iso)
+
+### Knuckleball
+![Knuckleball Horizantal](https://github.com/AdamOCJ/FinalProject/blob/master/Knuckle-Hor.png?raw=true)
+![Knuckleball Horizantal](https://github.com/AdamOCJ/FinalProject/blob/master/Knuckle-Vert.png?raw=true)
