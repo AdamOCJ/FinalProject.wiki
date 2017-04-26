@@ -38,7 +38,10 @@ The goal for this project is to model and simulate several different types of pi
 
 ### Knuckleball
 30 degrees initial axis of rotation
+
 ![Knuckleball Horizantal](https://github.com/AdamOCJ/FinalProject/blob/master/Knuckle-Hor.png?raw=true)
+
 20 degrees initial axis of rotation
+
 ![Knuckleball Horizantal](https://github.com/AdamOCJ/FinalProject/blob/master/Knuckle-Hor2.png?raw=true)
 ![Knuckleball Horizantal](https://github.com/AdamOCJ/FinalProject/blob/master/Knuckle-Vert.png?raw=true)
